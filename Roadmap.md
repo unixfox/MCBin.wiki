@@ -1,3 +1,2 @@
 # Fonctionnalités à venir.
-* Script fonctionnant au démarrage de l'OS.
-* Décompte avant redémarrage du serveur.
+* Vérifier si le serveur est démarré avant d'exécuter la commande start, restart et stop.
