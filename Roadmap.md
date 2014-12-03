@@ -1,2 +1,3 @@
 # Fonctionnalités à venir.
 * Vérifier si le serveur est démarré avant d'exécuter la commande start, restart et stop.
+* Force stop le serveur
