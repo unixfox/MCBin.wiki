@@ -1,4 +1,7 @@
 # Fonctionnalités à venir.
+
+> The Roadmap is in French because I am Belgian. Sorry.
+
 ## [Version 2.1](https://github.com/unixfox/Minecraft-Server-Linux-service/tree/dev-2.1)
 * Aide incorporée au script. 
 * Vérifier si le serveur est démarré avant d'exécuter la commande start, restart et stop.
