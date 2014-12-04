@@ -3,11 +3,11 @@
 * Aide incorporée au script. 
 * Vérifier si le serveur est démarré avant d'exécuter la commande start, restart et stop.
 * Force stop le serveur.
-* [Gestion multiples serveurs (=Bungeecord).](https://github.com/unixfox/Minecraft-Server-Linux-service/commit/012de37779d1b6a628c1ce5d7b1560dcfb1dd009)
 * Tutoriel d'explication pour le redémarrage automatique.
 * |Bungeecord| Est-ce que le(s) serveur(s) est(sont) actifs ?
 
 ### En développement
+* [Gestion multiples serveurs (=Bungeecord).](https://github.com/unixfox/Minecraft-Server-Linux-service/commit/012de37779d1b6a628c1ce5d7b1560dcfb1dd009)
 * [Script d'installation automatique du service.](https://github.com/unixfox/Minecraft-Server-Linux-service/commit/38ac1563705bfe9d48faed9e0d78788774fa24b8)
 
 ## [Version 2.2](https://github.com/unixfox/Minecraft-Server-Linux-service/milestones/2.2)
