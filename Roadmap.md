@@ -16,9 +16,9 @@
 * Sauvegarder le(s) serveur(s).
 * Gestion de la configuration dans un fichier texte.
 
-## Version 2.3 
+## [Version 2.3](https://github.com/unixfox/Minecraft-Server-Linux-service/milestones/2.3) 
 * Gestion des chunks sur la mémoire RAM.
 * Mettre à jour automatiquement le(s) serveur(s) : Vanilla et Spigot.
 * Installation interactive du script.
-## Version 3.0
+## [Version 3.0](https://github.com/unixfox/Minecraft-Server-Linux-service/milestones/3.0)
 * Regroupement des deux scripts en un seul. Possibilité de choisir dans la configuration.
