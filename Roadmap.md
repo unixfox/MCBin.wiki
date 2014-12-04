@@ -6,13 +6,16 @@
 * [Gestion multiples serveurs (=Bungeecord).](https://github.com/unixfox/Minecraft-Server-Linux-service/commit/012de37779d1b6a628c1ce5d7b1560dcfb1dd009)
 * Tutoriel d'explication pour le redémarrage automatique.
 * |Bungeecord| Est-ce que le(s) serveur(s) est(sont) actifs ?
+
 ### En développement
 * [Script d'installation automatique du service.](https://github.com/unixfox/Minecraft-Server-Linux-service/commit/38ac1563705bfe9d48faed9e0d78788774fa24b8)
+
 ## [Version 2.2](https://github.com/unixfox/Minecraft-Server-Linux-service/milestones/2.2)
 * Gestion de plusieurs serveurs sur plusieurs utilisateurs.
 * Log du service
 * Sauvegarder le(s) serveur(s).
 * Gestion de la configuration dans un fichier texte.
+
 ## Version 2.3 
 * Gestion des chunks sur la mémoire RAM.
 * Mettre à jour automatiquement le(s) serveur(s) : Vanilla et Spigot.
