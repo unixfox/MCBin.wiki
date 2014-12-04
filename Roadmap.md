@@ -8,3 +8,5 @@
 * Log du service
 * Gestion des chunks sur la mémoire RAM.
 * Sauvegarder le(s) serveur(s).
+* Mettre à jour automatiquement le(s) serveur(s) : Vanilla et Spigot.
+* |Bungeecord| Liste des serveurs actifs.
