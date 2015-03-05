@@ -1,1 +1,1 @@
-#[Page déplacée sur la documentation actuelle !](http://unixfox.github.io/Minecraft-Server-Linux-service/)
+#[Page déplacée sur la documentation actuelle !](http://service-minecraft.unixfox.eu/)
